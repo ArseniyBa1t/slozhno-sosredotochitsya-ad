@@ -239,6 +239,16 @@
   }
 }
 
+@media (768px <= width < 1024px) {
+  .content-section {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+
+  .content-section__articles:not(.content-section__articles_factors) {
+    grid-column: 2;
+  }
+}
+
 @media (width >= 1024px) {
   .header__theme-menu {
     align-self: start;
